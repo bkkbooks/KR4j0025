@@ -1,0 +1,74 @@
+canonical_identifier: bkk:krp/KR4j0025/v1
+canonical_location: https://kanripo.org/bkk/KR4j0025/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 酒邊詞
+  date: '2015-08-25 00:47:36.847637'
+  source:
+    repository: kanripo
+    path: KR4j0025
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR4j0025_000.yaml, hash: 'sha256:ede6865fd9d3ed009451dd72bb3b9ccaa2f584293373457a1a1e13373ffa0c97'}
+  - {seq: 1, filename: KR4j0025_001.yaml, hash: 'sha256:15660ffb1fd32a50eb2027c6b77838eb5b2c4e42d4ca7fd7892a7bcb00c31fdf'}
+  - {seq: 2, filename: KR4j0025_002.yaml, hash: 'sha256:81a0e7d99ce141f0a4fe63872ce59b735dd5d047104977b9abeeab2cce0e174f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4j0025_000.markers.yaml, hash: 'sha256:840b728f173a9156951e9b4d561c510f98908c22e31c3cb60fc5920b3aa68062'}
+  - {seq: 1, role: markers, filename: assets/KR4j0025_001.markers.yaml, hash: 'sha256:66ac1297232022e1f0f16bec348a5f98dadf0e7773ce915faf363fb15eb6d138'}
+  - {seq: 2, role: markers, filename: assets/KR4j0025_002.markers.yaml, hash: 'sha256:84ac4ac37eedf29395d96cf056f8f3eda29d5e2f7f49ae389009a37b4f226fc1'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4j0025_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 482
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR4j0025_WYG_000-3a
+    span:
+    - body
+    - 482
+    - 817
+  label: 原序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4j0025_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 8296
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4j0025_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 3602
+  label: 卷下
+  type: section
+  level: 1
+hash: sha256:accb0b4a908711e9f9f3dea4ed0895e36ed268575549ff2e36e538e8216fe162
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
